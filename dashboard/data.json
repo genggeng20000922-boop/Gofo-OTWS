@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T12:17:27+08:00",
-  "generated_ts": 1796617047,
+  "updated_at": "2026-12-07T23:44:26+08:00",
+  "generated_ts": 1796658266,
   "scope": "all",
   "schedule": {
     "cron": "*/5 * * * *",
@@ -18,7 +18,7 @@
       {
         "id": "tbl3mOJhdyedSGZH",
         "name": "1、推广计划",
-        "rows": 454
+        "rows": 443
       }
     ]
   },
@@ -37,12 +37,12 @@
       }
     },
     "plan": {
-      "total_tasks": 454,
+      "total_tasks": 443,
       "site_count": 113,
-      "supplier_count": 100
+      "supplier_count": 96
     },
     "supplier": {
-      "total_unique": 100,
+      "total_unique": 96,
       "cross_region_count": 15
     }
   },
@@ -1219,21 +1219,21 @@
     }
   },
   "plan": {
-    "total_tasks": 454,
+    "total_tasks": 443,
     "site_count": 113,
-    "supplier_count": 100,
+    "supplier_count": 96,
     "status_dist": {
-      "已完成": 47,
+      "已完成": 45,
       "关闭": 12,
-      "延期": 17,
-      "进行中": 10,
-      "暂不推进": 50,
+      "进行中": 2,
+      "暂不推进": 51,
+      "延期": 15,
       "待开始": 74,
       "未填写": 244
     },
     "region_dist": {
-      "美西大区": 34,
-      "德州大区": 66,
+      "美西大区": 24,
+      "德州大区": 65,
       "佛州大区": 52,
       "中南大区": 88,
       "大湖大区": 82,
@@ -1247,15 +1247,16 @@
     },
     "region_status_matrix": {
       "美西大区": {
-        "已完成": 30,
-        "关闭": 4
+        "已完成": 19,
+        "关闭": 4,
+        "未填写": 1
       },
       "德州大区": {
-        "已完成": 2,
-        "延期": 9,
         "进行中": 2,
-        "暂不推进": 3,
-        "未填写": 50
+        "暂不推进": 4,
+        "已完成": 3,
+        "延期": 7,
+        "未填写": 49
       },
       "佛州大区": {
         "暂不推进": 22,
@@ -1273,10 +1274,9 @@
         "未填写": 48
       },
       "Ground项目部": {
-        "已完成": 4,
+        "已完成": 6,
         "待开始": 22,
-        "关闭": 1,
-        "进行中": 2
+        "关闭": 1
       },
       "东北大区": {
         "已完成": 8,
@@ -1285,7 +1285,7 @@
         "未填写": 45
       },
       "加拿大大区": {
-        "进行中": 6
+        "已完成": 6
       },
       "荷兰": {
         "已完成": 2,
@@ -1302,7 +1302,7 @@
       }
     },
     "batch_dist": {
-      "第一批": 36,
+      "第一批": 25,
       "第三批": 9,
       "第四批": 4,
       "未填写": 385,
@@ -1314,10 +1314,10 @@
     }
   },
   "supplier": {
-    "total_unique": 100,
-    "sum_by_region": 120,
+    "total_unique": 96,
+    "sum_by_region": 116,
     "cross_region_count": 15,
-    "task_count": 437,
+    "task_count": 426,
     "excluded_suppliers": [
       "STORX"
     ],
@@ -1867,7 +1867,7 @@
       {
         "region": "德州大区",
         "supplier_count": 19,
-        "task_count": 66,
+        "task_count": 65,
         "suppliers": [
           {
             "name": "MakerS Express LLC",
@@ -1887,7 +1887,7 @@
               {
                 "name": "DFW.H",
                 "type": "HUB",
-                "status": "进行中"
+                "status": "已完成"
               },
               {
                 "name": "IAH",
@@ -1897,7 +1897,7 @@
               {
                 "name": "IAH.H",
                 "type": "HUB",
-                "status": "进行中"
+                "status": "已完成"
               },
               {
                 "name": "MEM.LIT",
@@ -1949,59 +1949,7 @@
               {
                 "name": "IAH.H",
                 "type": "HUB",
-                "status": "延期"
-              },
-              {
-                "name": "MEM.LIT",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "OKC",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "SAT",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "TUL",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "TYR",
-                "type": "站点",
-                "status": ""
-              }
-            ]
-          },
-          {
-            "name": "LLLYNN Logistics INC",
-            "tasks": 9,
-            "site_count": 9,
-            "sites": [
-              {
-                "name": "AUS",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "DFW",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "DFW.H",
-                "type": "HUB",
-                "status": ""
-              },
-              {
-                "name": "IAH",
-                "type": "站点",
-                "status": ""
+                "status": "暂不推进"
               },
               {
                 "name": "MEM.LIT",
@@ -2078,6 +2026,53 @@
             ]
           },
           {
+            "name": "LLLYNN Logistics INC",
+            "tasks": 8,
+            "site_count": 8,
+            "sites": [
+              {
+                "name": "AUS",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "DFW",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "IAH",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "MEM.LIT",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "OKC",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "SAT",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "TUL",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "TYR",
+                "type": "站点",
+                "status": ""
+              }
+            ]
+          },
+          {
             "name": "FAST HORSE LOGISTICS LLC",
             "tasks": 5,
             "site_count": 5,
@@ -2090,7 +2085,7 @@
               {
                 "name": "DFW.H",
                 "type": "HUB",
-                "status": "暂不推进"
+                "status": "进行中"
               },
               {
                 "name": "OKC",
@@ -2127,7 +2122,7 @@
               {
                 "name": "IAH.H",
                 "type": "HUB",
-                "status": "延期"
+                "status": "暂不推进"
               }
             ]
           },
@@ -2144,7 +2139,7 @@
               {
                 "name": "IAH.H",
                 "type": "HUB",
-                "status": "已完成"
+                "status": "进行中"
               },
               {
                 "name": "MEM.LIT",
@@ -2336,13 +2331,13 @@
       },
       {
         "region": "美西大区",
-        "supplier_count": 16,
-        "task_count": 33,
+        "supplier_count": 12,
+        "task_count": 23,
         "suppliers": [
           {
             "name": "AAS Express LLC",
-            "tasks": 7,
-            "site_count": 7,
+            "tasks": 4,
+            "site_count": 4,
             "sites": [
               {
                 "name": "CNO.H",
@@ -2350,19 +2345,9 @@
                 "status": "已完成"
               },
               {
-                "name": "DEN",
-                "type": "HUB",
-                "status": "已完成"
-              },
-              {
                 "name": "LAV.H",
                 "type": "HUB",
                 "status": "关闭"
-              },
-              {
-                "name": "PHX",
-                "type": "站点",
-                "status": "已完成"
               },
               {
                 "name": "SAN01",
@@ -2370,44 +2355,7 @@
                 "status": "关闭"
               },
               {
-                "name": "SEA.H",
-                "type": "HUB",
-                "status": "已完成"
-              },
-              {
                 "name": "SFO.H",
-                "type": "HUB",
-                "status": "已完成"
-              }
-            ]
-          },
-          {
-            "name": "J&S Out Front delivery and Transportation LLC",
-            "tasks": 5,
-            "site_count": 5,
-            "sites": [
-              {
-                "name": "CNO.H",
-                "type": "HUB",
-                "status": "已完成"
-              },
-              {
-                "name": "DEN",
-                "type": "HUB",
-                "status": "已完成"
-              },
-              {
-                "name": "LAV.H",
-                "type": "HUB",
-                "status": "已完成"
-              },
-              {
-                "name": "PHX",
-                "type": "站点",
-                "status": "已完成"
-              },
-              {
-                "name": "SEA.H",
                 "type": "HUB",
                 "status": "已完成"
               }
@@ -2448,7 +2396,7 @@
               {
                 "name": "CNO.H",
                 "type": "HUB",
-                "status": "已完成"
+                "status": "关闭"
               },
               {
                 "name": "LAV.H",
@@ -2458,7 +2406,7 @@
               {
                 "name": "SAN01",
                 "type": "站点",
-                "status": "关闭"
+                "status": "已完成"
               }
             ]
           },
@@ -2475,6 +2423,23 @@
               {
                 "name": "PHX",
                 "type": "站点",
+                "status": "已完成"
+              }
+            ]
+          },
+          {
+            "name": "Imperial Workforce LLC",
+            "tasks": 2,
+            "site_count": 2,
+            "sites": [
+              {
+                "name": "PHX",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "SEA.H",
+                "type": "HUB",
                 "status": "已完成"
               }
             ]
@@ -2509,36 +2474,12 @@
             ]
           },
           {
-            "name": "Alliance Guard Service Inc",
-            "tasks": 1,
-            "site_count": 1,
-            "sites": [
-              {
-                "name": "CNO.H",
-                "type": "HUB",
-                "status": "已完成"
-              }
-            ]
-          },
-          {
             "name": "April Flower LLC",
             "tasks": 1,
             "site_count": 1,
             "sites": [
               {
                 "name": "DEN",
-                "type": "HUB",
-                "status": "已完成"
-              }
-            ]
-          },
-          {
-            "name": "Dynasty Employment Solutions Inc",
-            "tasks": 1,
-            "site_count": 1,
-            "sites": [
-              {
-                "name": "CNO.H",
                 "type": "HUB",
                 "status": "已完成"
               }
@@ -2569,31 +2510,7 @@
             ]
           },
           {
-            "name": "HONGYUN LOGISTICS LLC",
-            "tasks": 1,
-            "site_count": 1,
-            "sites": [
-              {
-                "name": "SFO.H",
-                "type": "HUB",
-                "status": "已完成"
-              }
-            ]
-          },
-          {
-            "name": "Imperial Workforce LLC",
-            "tasks": 1,
-            "site_count": 1,
-            "sites": [
-              {
-                "name": "SEA.H",
-                "type": "HUB",
-                "status": "已完成"
-              }
-            ]
-          },
-          {
-            "name": "Nova Space Inc",
+            "name": "J&S Out Front delivery and Transportation LLC",
             "tasks": 1,
             "site_count": 1,
             "sites": [
@@ -3760,7 +3677,7 @@
               {
                 "name": "IAH.G",
                 "type": "HUB",
-                "status": "进行中"
+                "status": "已完成"
               }
             ]
           },
@@ -3772,7 +3689,7 @@
               {
                 "name": "IAH.G",
                 "type": "HUB",
-                "status": "进行中"
+                "status": "已完成"
               }
             ]
           },
@@ -4231,12 +4148,12 @@
               {
                 "name": "YVR.H",
                 "type": "HUB",
-                "status": "进行中"
+                "status": "已完成"
               },
               {
                 "name": "YYZ.H",
                 "type": "HUB",
-                "status": "进行中"
+                "status": "已完成"
               }
             ]
           },
@@ -4248,7 +4165,7 @@
               {
                 "name": "YVR.H",
                 "type": "HUB",
-                "status": "进行中"
+                "status": "已完成"
               }
             ]
           },
@@ -4260,7 +4177,7 @@
               {
                 "name": "YYZ.H",
                 "type": "HUB",
-                "status": "进行中"
+                "status": "已完成"
               }
             ]
           },
@@ -4272,7 +4189,7 @@
               {
                 "name": "YYZ.H",
                 "type": "HUB",
-                "status": "进行中"
+                "status": "已完成"
               }
             ]
           },
@@ -4284,7 +4201,7 @@
               {
                 "name": "YYZ.H",
                 "type": "HUB",
-                "status": "进行中"
+                "status": "已完成"
               }
             ]
           }
