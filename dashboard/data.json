@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T12:39:20+08:00",
-  "generated_ts": 1796704760,
+  "updated_at": "2026-12-08T23:57:19+08:00",
+  "generated_ts": 1796745439,
   "scope": "all",
   "schedule": {
     "cron": "*/5 * * * *",
@@ -18,7 +18,7 @@
       {
         "id": "tbl3mOJhdyedSGZH",
         "name": "1、推广计划",
-        "rows": 443
+        "rows": 438
       }
     ]
   },
@@ -37,13 +37,13 @@
       }
     },
     "plan": {
-      "total_tasks": 443,
+      "total_tasks": 438,
       "site_count": 113,
-      "supplier_count": 96
+      "supplier_count": 85
     },
     "supplier": {
-      "total_unique": 96,
-      "cross_region_count": 15
+      "total_unique": 85,
+      "cross_region_count": 13
     }
   },
   "progress": {
@@ -1219,24 +1219,24 @@
     }
   },
   "plan": {
-    "total_tasks": 443,
+    "total_tasks": 438,
     "site_count": 113,
-    "supplier_count": 96,
+    "supplier_count": 85,
     "status_dist": {
       "已完成": 45,
-      "关闭": 12,
-      "进行中": 2,
-      "暂不推进": 51,
+      "关闭": 11,
+      "暂不推进": 48,
+      "进行中": 1,
       "延期": 15,
       "待开始": 74,
       "未填写": 244
     },
     "region_dist": {
       "美西大区": 24,
-      "德州大区": 65,
+      "德州大区": 64,
       "佛州大区": 52,
-      "中南大区": 88,
-      "大湖大区": 82,
+      "中南大区": 85,
+      "大湖大区": 81,
       "Ground项目部": 29,
       "东北大区": 79,
       "加拿大大区": 6,
@@ -1252,9 +1252,9 @@
         "未填写": 1
       },
       "德州大区": {
-        "进行中": 2,
         "暂不推进": 4,
         "已完成": 3,
+        "进行中": 1,
         "延期": 7,
         "未填写": 49
       },
@@ -1263,14 +1263,14 @@
         "未填写": 30
       },
       "中南大区": {
-        "暂不推进": 25,
+        "暂不推进": 22,
         "延期": 8,
         "未填写": 55
       },
       "大湖大区": {
         "已完成": 1,
-        "关闭": 5,
         "待开始": 28,
+        "关闭": 4,
         "未填写": 48
       },
       "Ground项目部": {
@@ -1303,10 +1303,10 @@
     },
     "batch_dist": {
       "第一批": 25,
-      "第三批": 9,
-      "第四批": 4,
-      "未填写": 385,
-      "第六批": 2,
+      "第三批": 4,
+      "第四批": 8,
+      "未填写": 382,
+      "第六批": 1,
       "第八批": 4,
       "第五批": 6,
       "第二批": 2,
@@ -1314,560 +1314,18 @@
     }
   },
   "supplier": {
-    "total_unique": 96,
-    "sum_by_region": 116,
-    "cross_region_count": 15,
-    "task_count": 426,
+    "total_unique": 85,
+    "sum_by_region": 103,
+    "cross_region_count": 13,
+    "task_count": 355,
     "excluded_suppliers": [
       "STORX"
     ],
     "by_region": [
       {
-        "region": "东北大区",
-        "supplier_count": 20,
-        "task_count": 79,
-        "suppliers": [
-          {
-            "name": "Direct Jobs Solutions Inc",
-            "tasks": 22,
-            "site_count": 22,
-            "sites": [
-              {
-                "name": "ALB",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "BDL",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "BDR",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "BOS",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "BUF",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "BWI",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "DCA",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "EWR.H",
-                "type": "HUB",
-                "status": "已完成"
-              },
-              {
-                "name": "FRG",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "GED",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "IAD",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "JFK01",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "LDJ",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "LGA",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "MDT",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "PHL01",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "PIT",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "PNE01（PHL02）",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "RIC01",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "RIC02",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "SYR",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "TEB",
-                "type": "站点",
-                "status": ""
-              }
-            ]
-          },
-          {
-            "name": "Employer Soultion Services Inc.",
-            "tasks": 10,
-            "site_count": 10,
-            "sites": [
-              {
-                "name": "BDL",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "BDR",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "BOS",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "BUF",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "IAD",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "JFK01",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "PHL01",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "PIT",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "RIC01",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "RIC02",
-                "type": "站点",
-                "status": ""
-              }
-            ]
-          },
-          {
-            "name": "Qianyi",
-            "tasks": 8,
-            "site_count": 8,
-            "sites": [
-              {
-                "name": "ALB",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "BUF",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "LDJ",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "MDT",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "ORF01",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "RIC02",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "SYR",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "TEB",
-                "type": "站点",
-                "status": "待开始"
-              }
-            ]
-          },
-          {
-            "name": "H B LUCKY INC",
-            "tasks": 7,
-            "site_count": 7,
-            "sites": [
-              {
-                "name": "BDL",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "BDR",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "BWI",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "BWI.H",
-                "type": "HUB",
-                "status": "已完成"
-              },
-              {
-                "name": "DCA",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "IAD",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "RIC01",
-                "type": "站点",
-                "status": "待开始"
-              }
-            ]
-          },
-          {
-            "name": "Z&Z Express Inc",
-            "tasks": 5,
-            "site_count": 5,
-            "sites": [
-              {
-                "name": "BDL",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "BDR",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "BUF",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "EWR.H",
-                "type": "HUB",
-                "status": "已完成"
-              },
-              {
-                "name": "PIT",
-                "type": "站点",
-                "status": "待开始"
-              }
-            ]
-          },
-          {
-            "name": "On Target Staffing, LLC",
-            "tasks": 4,
-            "site_count": 4,
-            "sites": [
-              {
-                "name": "BWI",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "GED",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "RIC01",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "RIC02",
-                "type": "站点",
-                "status": ""
-              }
-            ]
-          },
-          {
-            "name": "Nexus Proservices Inc",
-            "tasks": 3,
-            "site_count": 3,
-            "sites": [
-              {
-                "name": "FRG",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "JFK01",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "LGA",
-                "type": "站点",
-                "status": "待开始"
-              }
-            ]
-          },
-          {
-            "name": "On Taregt",
-            "tasks": 3,
-            "site_count": 3,
-            "sites": [
-              {
-                "name": "ABE",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "GED",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "ORF01",
-                "type": "站点",
-                "status": "待开始"
-              }
-            ]
-          },
-          {
-            "name": "AAS Express LLC",
-            "tasks": 2,
-            "site_count": 2,
-            "sites": [
-              {
-                "name": "BWI",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "BWI.H",
-                "type": "HUB",
-                "status": "已完成"
-              }
-            ]
-          },
-          {
-            "name": "APEX STAFFING SOLUTION INC",
-            "tasks": 2,
-            "site_count": 2,
-            "sites": [
-              {
-                "name": "JFK.H",
-                "type": "HUB",
-                "status": "关闭"
-              },
-              {
-                "name": "JFK01",
-                "type": "站点",
-                "status": ""
-              }
-            ]
-          },
-          {
-            "name": "ESS/HY",
-            "tasks": 2,
-            "site_count": 2,
-            "sites": [
-              {
-                "name": "PHL01",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "PNE01（PHL02）",
-                "type": "站点",
-                "status": "待开始"
-              }
-            ]
-          },
-          {
-            "name": "Imperial Workforce LLC",
-            "tasks": 2,
-            "site_count": 2,
-            "sites": [
-              {
-                "name": "EWR.H",
-                "type": "HUB",
-                "status": "已完成"
-              },
-              {
-                "name": "JFK.H",
-                "type": "HUB",
-                "status": "关闭"
-              }
-            ]
-          },
-          {
-            "name": "Total Express",
-            "tasks": 2,
-            "site_count": 2,
-            "sites": [
-              {
-                "name": "RIC01",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "RIC02",
-                "type": "站点",
-                "status": ""
-              }
-            ]
-          },
-          {
-            "name": "Activ Staffing LLC",
-            "tasks": 1,
-            "site_count": 1,
-            "sites": [
-              {
-                "name": "EWR.H",
-                "type": "HUB",
-                "status": "已完成"
-              }
-            ]
-          },
-          {
-            "name": "General Workforce NJ LLC",
-            "tasks": 1,
-            "site_count": 1,
-            "sites": [
-              {
-                "name": "BOS",
-                "type": "站点",
-                "status": "待开始"
-              }
-            ]
-          },
-          {
-            "name": "LONG RIVER LT INC",
-            "tasks": 1,
-            "site_count": 1,
-            "sites": [
-              {
-                "name": "EWR.H",
-                "type": "HUB",
-                "status": "已完成"
-              }
-            ]
-          },
-          {
-            "name": "MAGIC CASTLE LLC",
-            "tasks": 1,
-            "site_count": 1,
-            "sites": [
-              {
-                "name": "BWI",
-                "type": "站点",
-                "status": ""
-              }
-            ]
-          },
-          {
-            "name": "PRIMAL ELEMENT INTERNATIONAL INC.",
-            "tasks": 1,
-            "site_count": 1,
-            "sites": [
-              {
-                "name": "JFK01",
-                "type": "站点",
-                "status": ""
-              }
-            ]
-          },
-          {
-            "name": "Qianyi EXPRESS INC",
-            "tasks": 1,
-            "site_count": 1,
-            "sites": [
-              {
-                "name": "EWR.H",
-                "type": "HUB",
-                "status": "已完成"
-              }
-            ]
-          },
-          {
-            "name": "Vald Staffing LLC",
-            "tasks": 1,
-            "site_count": 1,
-            "sites": [
-              {
-                "name": "BWI",
-                "type": "站点",
-                "status": ""
-              }
-            ]
-          }
-        ]
-      },
-      {
         "region": "德州大区",
-        "supplier_count": 19,
-        "task_count": 65,
+        "supplier_count": 17,
+        "task_count": 60,
         "suppliers": [
           {
             "name": "MakerS Express LLC",
@@ -2127,28 +1585,6 @@
             ]
           },
           {
-            "name": "Grace Hymn LLC",
-            "tasks": 3,
-            "site_count": 3,
-            "sites": [
-              {
-                "name": "IAH",
-                "type": "站点",
-                "status": "延期"
-              },
-              {
-                "name": "IAH.H",
-                "type": "HUB",
-                "status": "进行中"
-              },
-              {
-                "name": "MEM.LIT",
-                "type": "站点",
-                "status": "延期"
-              }
-            ]
-          },
-          {
             "name": "PowerHouse Staffing",
             "tasks": 3,
             "site_count": 3,
@@ -2201,23 +1637,6 @@
                 "name": "IAH",
                 "type": "站点",
                 "status": ""
-              }
-            ]
-          },
-          {
-            "name": "JPA",
-            "tasks": 2,
-            "site_count": 2,
-            "sites": [
-              {
-                "name": "AUS",
-                "type": "站点",
-                "status": "延期"
-              },
-              {
-                "name": "SAT",
-                "type": "站点",
-                "status": "延期"
               }
             ]
           },
@@ -2322,6 +1741,410 @@
             "sites": [
               {
                 "name": "DFW",
+                "type": "站点",
+                "status": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "region": "东北大区",
+        "supplier_count": 16,
+        "task_count": 57,
+        "suppliers": [
+          {
+            "name": "Direct Jobs Solutions Inc",
+            "tasks": 22,
+            "site_count": 22,
+            "sites": [
+              {
+                "name": "ALB",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "BDL",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "BDR",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "BOS",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "BUF",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "BWI",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "DCA",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "EWR.H",
+                "type": "HUB",
+                "status": "已完成"
+              },
+              {
+                "name": "FRG",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "GED",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "IAD",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "JFK01",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "LDJ",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "LGA",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "MDT",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "PHL01",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "PIT",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "PNE01（PHL02）",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "RIC01",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "RIC02",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "SYR",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "TEB",
+                "type": "站点",
+                "status": ""
+              }
+            ]
+          },
+          {
+            "name": "H B LUCKY INC",
+            "tasks": 7,
+            "site_count": 7,
+            "sites": [
+              {
+                "name": "BDL",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "BDR",
+                "type": "站点",
+                "status": "待开始"
+              },
+              {
+                "name": "BWI",
+                "type": "站点",
+                "status": "待开始"
+              },
+              {
+                "name": "BWI.H",
+                "type": "HUB",
+                "status": "已完成"
+              },
+              {
+                "name": "DCA",
+                "type": "站点",
+                "status": "待开始"
+              },
+              {
+                "name": "IAD",
+                "type": "站点",
+                "status": "待开始"
+              },
+              {
+                "name": "RIC01",
+                "type": "站点",
+                "status": "待开始"
+              }
+            ]
+          },
+          {
+            "name": "Z&Z Express Inc",
+            "tasks": 5,
+            "site_count": 5,
+            "sites": [
+              {
+                "name": "BDL",
+                "type": "站点",
+                "status": "待开始"
+              },
+              {
+                "name": "BDR",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "BUF",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "EWR.H",
+                "type": "HUB",
+                "status": "已完成"
+              },
+              {
+                "name": "PIT",
+                "type": "站点",
+                "status": "待开始"
+              }
+            ]
+          },
+          {
+            "name": "On Target Staffing, LLC",
+            "tasks": 4,
+            "site_count": 4,
+            "sites": [
+              {
+                "name": "BWI",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "GED",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "RIC01",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "RIC02",
+                "type": "站点",
+                "status": ""
+              }
+            ]
+          },
+          {
+            "name": "Nexus Proservices Inc",
+            "tasks": 3,
+            "site_count": 3,
+            "sites": [
+              {
+                "name": "FRG",
+                "type": "站点",
+                "status": "待开始"
+              },
+              {
+                "name": "JFK01",
+                "type": "站点",
+                "status": "待开始"
+              },
+              {
+                "name": "LGA",
+                "type": "站点",
+                "status": "待开始"
+              }
+            ]
+          },
+          {
+            "name": "AAS Express LLC",
+            "tasks": 2,
+            "site_count": 2,
+            "sites": [
+              {
+                "name": "BWI",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "BWI.H",
+                "type": "HUB",
+                "status": "已完成"
+              }
+            ]
+          },
+          {
+            "name": "APEX STAFFING SOLUTION INC",
+            "tasks": 2,
+            "site_count": 2,
+            "sites": [
+              {
+                "name": "JFK.H",
+                "type": "HUB",
+                "status": "关闭"
+              },
+              {
+                "name": "JFK01",
+                "type": "站点",
+                "status": ""
+              }
+            ]
+          },
+          {
+            "name": "ESS/HY",
+            "tasks": 2,
+            "site_count": 2,
+            "sites": [
+              {
+                "name": "PHL01",
+                "type": "站点",
+                "status": "待开始"
+              },
+              {
+                "name": "PNE01（PHL02）",
+                "type": "站点",
+                "status": "待开始"
+              }
+            ]
+          },
+          {
+            "name": "Imperial Workforce LLC",
+            "tasks": 2,
+            "site_count": 2,
+            "sites": [
+              {
+                "name": "EWR.H",
+                "type": "HUB",
+                "status": "已完成"
+              },
+              {
+                "name": "JFK.H",
+                "type": "HUB",
+                "status": "关闭"
+              }
+            ]
+          },
+          {
+            "name": "Total Express",
+            "tasks": 2,
+            "site_count": 2,
+            "sites": [
+              {
+                "name": "RIC01",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "RIC02",
+                "type": "站点",
+                "status": ""
+              }
+            ]
+          },
+          {
+            "name": "Activ Staffing LLC",
+            "tasks": 1,
+            "site_count": 1,
+            "sites": [
+              {
+                "name": "EWR.H",
+                "type": "HUB",
+                "status": "已完成"
+              }
+            ]
+          },
+          {
+            "name": "LONG RIVER LT INC",
+            "tasks": 1,
+            "site_count": 1,
+            "sites": [
+              {
+                "name": "EWR.H",
+                "type": "HUB",
+                "status": "已完成"
+              }
+            ]
+          },
+          {
+            "name": "MAGIC CASTLE LLC",
+            "tasks": 1,
+            "site_count": 1,
+            "sites": [
+              {
+                "name": "BWI",
+                "type": "站点",
+                "status": ""
+              }
+            ]
+          },
+          {
+            "name": "PRIMAL ELEMENT INTERNATIONAL INC.",
+            "tasks": 1,
+            "site_count": 1,
+            "sites": [
+              {
+                "name": "JFK01",
+                "type": "站点",
+                "status": ""
+              }
+            ]
+          },
+          {
+            "name": "Qianyi EXPRESS INC",
+            "tasks": 1,
+            "site_count": 1,
+            "sites": [
+              {
+                "name": "EWR.H",
+                "type": "HUB",
+                "status": "已完成"
+              }
+            ]
+          },
+          {
+            "name": "Vald Staffing LLC",
+            "tasks": 1,
+            "site_count": 1,
+            "sites": [
+              {
+                "name": "BWI",
                 "type": "站点",
                 "status": ""
               }
@@ -2536,92 +2359,347 @@
         ]
       },
       {
-        "region": "中南大区",
-        "supplier_count": 11,
-        "task_count": 88,
+        "region": "佛州大区",
+        "supplier_count": 10,
+        "task_count": 52,
         "suppliers": [
           {
-            "name": "JC-SL Express Inc",
-            "tasks": 15,
-            "site_count": 15,
+            "name": "Joy On Us Llc",
+            "tasks": 8,
+            "site_count": 8,
             "sites": [
               {
-                "name": "ATL",
+                "name": "FTM",
                 "type": "站点",
-                "status": "暂不推进"
+                "status": ""
               },
               {
-                "name": "ATL.H",
+                "name": "JAX",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "MCO.H",
                 "type": "HUB",
                 "status": "暂不推进"
               },
               {
-                "name": "AVL",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "BNA",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "CAE",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "CLT.H",
+                "name": "MIA.H",
                 "type": "HUB",
                 "status": "暂不推进"
               },
               {
-                "name": "CLT01",
+                "name": "OCF",
                 "type": "站点",
                 "status": ""
               },
               {
-                "name": "CLT02",
+                "name": "SRQ",
                 "type": "站点",
                 "status": ""
               },
               {
-                "name": "GSO",
+                "name": "TPA",
                 "type": "站点",
                 "status": ""
               },
               {
-                "name": "GSP",
+                "name": "WPB",
                 "type": "站点",
-                "status": "延期"
+                "status": "暂不推进"
+              }
+            ]
+          },
+          {
+            "name": "Masis Staffing Services",
+            "tasks": 8,
+            "site_count": 8,
+            "sites": [
+              {
+                "name": "FTM",
+                "type": "站点",
+                "status": "暂不推进"
               },
               {
-                "name": "MAC",
+                "name": "JAX",
                 "type": "站点",
-                "status": ""
+                "status": "暂不推进"
               },
               {
-                "name": "PDK",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "PDK.H",
+                "name": "MCO.H",
                 "type": "HUB",
                 "status": "暂不推进"
               },
               {
-                "name": "RDU",
-                "type": "站点",
-                "status": ""
+                "name": "MIA.H",
+                "type": "HUB",
+                "status": "暂不推进"
               },
               {
-                "name": "TRI",
+                "name": "OCF",
+                "type": "站点",
+                "status": "暂不推进"
+              },
+              {
+                "name": "SRQ",
+                "type": "站点",
+                "status": "暂不推进"
+              },
+              {
+                "name": "TPA",
+                "type": "站点",
+                "status": "暂不推进"
+              },
+              {
+                "name": "WPB",
                 "type": "站点",
                 "status": ""
               }
             ]
           },
+          {
+            "name": "Mynn",
+            "tasks": 8,
+            "site_count": 8,
+            "sites": [
+              {
+                "name": "FTM",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "JAX",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "MCO.H",
+                "type": "HUB",
+                "status": "暂不推进"
+              },
+              {
+                "name": "MIA.H",
+                "type": "HUB",
+                "status": "暂不推进"
+              },
+              {
+                "name": "OCF",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "SRQ",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "TPA",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "WPB",
+                "type": "站点",
+                "status": ""
+              }
+            ]
+          },
+          {
+            "name": "POPULARILY LLC",
+            "tasks": 8,
+            "site_count": 8,
+            "sites": [
+              {
+                "name": "FTM",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "JAX",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "MCO.H",
+                "type": "HUB",
+                "status": "暂不推进"
+              },
+              {
+                "name": "MIA.H",
+                "type": "HUB",
+                "status": "暂不推进"
+              },
+              {
+                "name": "OCF",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "SRQ",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "TPA",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "WPB",
+                "type": "站点",
+                "status": ""
+              }
+            ]
+          },
+          {
+            "name": "RAPID DISPATCH SOULUTION LLC",
+            "tasks": 8,
+            "site_count": 8,
+            "sites": [
+              {
+                "name": "FTM",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "JAX",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "MCO.H",
+                "type": "HUB",
+                "status": "暂不推进"
+              },
+              {
+                "name": "MIA.H",
+                "type": "HUB",
+                "status": "暂不推进"
+              },
+              {
+                "name": "OCF",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "SRQ",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "TPA",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "WPB",
+                "type": "站点",
+                "status": ""
+              }
+            ]
+          },
+          {
+            "name": "SELECT HR SERVICES LLC",
+            "tasks": 8,
+            "site_count": 8,
+            "sites": [
+              {
+                "name": "FTM",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "JAX",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "MCO.H",
+                "type": "HUB",
+                "status": "暂不推进"
+              },
+              {
+                "name": "MIA.H",
+                "type": "HUB",
+                "status": "暂不推进"
+              },
+              {
+                "name": "OCF",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "SRQ",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "TPA",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "WPB",
+                "type": "站点",
+                "status": ""
+              }
+            ]
+          },
+          {
+            "name": "Delin",
+            "tasks": 1,
+            "site_count": 1,
+            "sites": [
+              {
+                "name": "MIA.H",
+                "type": "HUB",
+                "status": "暂不推进"
+              }
+            ]
+          },
+          {
+            "name": "DRT 88, Inc",
+            "tasks": 1,
+            "site_count": 1,
+            "sites": [
+              {
+                "name": "MIA.H",
+                "type": "HUB",
+                "status": "暂不推进"
+              }
+            ]
+          },
+          {
+            "name": "Luxor Staffing,Inc",
+            "tasks": 1,
+            "site_count": 1,
+            "sites": [
+              {
+                "name": "MCO.H",
+                "type": "HUB",
+                "status": "暂不推进"
+              }
+            ]
+          },
+          {
+            "name": "MB DELIVERY EXPRESS INC.",
+            "tasks": 1,
+            "site_count": 1,
+            "sites": [
+              {
+                "name": "MCO.H",
+                "type": "HUB",
+                "status": "暂不推进"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "region": "中南大区",
+        "supplier_count": 9,
+        "task_count": 72,
+        "suppliers": [
           {
             "name": "Imperial Workforce LLC",
             "tasks": 13,
@@ -3044,138 +3122,14 @@
                 "status": "暂不推进"
               }
             ]
-          },
-          {
-            "name": "Select HR",
-            "tasks": 1,
-            "site_count": 1,
-            "sites": [
-              {
-                "name": "VPC",
-                "type": "站点",
-                "status": "延期"
-              }
-            ]
           }
         ]
       },
       {
         "region": "大湖大区",
-        "supplier_count": 11,
-        "task_count": 82,
+        "supplier_count": 9,
+        "task_count": 58,
         "suppliers": [
-          {
-            "name": "Grace Hymn LLC",
-            "tasks": 21,
-            "site_count": 21,
-            "sites": [
-              {
-                "name": "BMI",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "CID",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "CLE",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "CMH",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "CVG.H",
-                "type": "HUB",
-                "status": "关闭"
-              },
-              {
-                "name": "DAY",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "DSM",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "DTW",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "FWA",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "GRB",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "IND",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "LEX",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "MCI",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "MKE",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "MSN",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "MSP",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "OMA",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "PIA",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "RFD",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "SDF",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "STL",
-                "type": "站点",
-                "status": "待开始"
-              }
-            ]
-          },
           {
             "name": "MakerS Express LLC",
             "tasks": 17,
@@ -3455,28 +3409,6 @@
             ]
           },
           {
-            "name": "JC-SL Express Inc",
-            "tasks": 3,
-            "site_count": 3,
-            "sites": [
-              {
-                "name": "IND",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "IND.H",
-                "type": "HUB",
-                "status": "关闭"
-              },
-              {
-                "name": "ORD",
-                "type": "站点",
-                "status": ""
-              }
-            ]
-          },
-          {
             "name": "Lucky WJ Corp",
             "tasks": 2,
             "site_count": 2,
@@ -3555,8 +3487,8 @@
       },
       {
         "region": "Ground项目部",
-        "supplier_count": 11,
-        "task_count": 14,
+        "supplier_count": 9,
+        "task_count": 11,
         "suppliers": [
           {
             "name": "J&S Out Front delivery and Transportation LLC",
@@ -3572,23 +3504,6 @@
                 "name": "ONT.G",
                 "type": "HUB",
                 "status": "已完成"
-              }
-            ]
-          },
-          {
-            "name": "Nexus Proservices Inc.",
-            "tasks": 2,
-            "site_count": 2,
-            "sites": [
-              {
-                "name": "AT303",
-                "type": "站点",
-                "status": "待开始"
-              },
-              {
-                "name": "NY112",
-                "type": "站点",
-                "status": "待开始"
               }
             ]
           },
@@ -3618,18 +3533,6 @@
                 "name": "ONT.G",
                 "type": "HUB",
                 "status": "已完成"
-              }
-            ]
-          },
-          {
-            "name": "Chase Labor Solutions LLLP",
-            "tasks": 1,
-            "site_count": 1,
-            "sites": [
-              {
-                "name": "CH600",
-                "type": "站点",
-                "status": "待开始"
               }
             ]
           },
@@ -3702,343 +3605,6 @@
                 "name": "AT303",
                 "type": "站点",
                 "status": "待开始"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "region": "佛州大区",
-        "supplier_count": 10,
-        "task_count": 52,
-        "suppliers": [
-          {
-            "name": "Joy On Us Llc",
-            "tasks": 8,
-            "site_count": 8,
-            "sites": [
-              {
-                "name": "FTM",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "JAX",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "MCO.H",
-                "type": "HUB",
-                "status": "暂不推进"
-              },
-              {
-                "name": "MIA.H",
-                "type": "HUB",
-                "status": "暂不推进"
-              },
-              {
-                "name": "OCF",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "SRQ",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "TPA",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "WPB",
-                "type": "站点",
-                "status": "暂不推进"
-              }
-            ]
-          },
-          {
-            "name": "Masis Staffing Services",
-            "tasks": 8,
-            "site_count": 8,
-            "sites": [
-              {
-                "name": "FTM",
-                "type": "站点",
-                "status": "暂不推进"
-              },
-              {
-                "name": "JAX",
-                "type": "站点",
-                "status": "暂不推进"
-              },
-              {
-                "name": "MCO.H",
-                "type": "HUB",
-                "status": "暂不推进"
-              },
-              {
-                "name": "MIA.H",
-                "type": "HUB",
-                "status": "暂不推进"
-              },
-              {
-                "name": "OCF",
-                "type": "站点",
-                "status": "暂不推进"
-              },
-              {
-                "name": "SRQ",
-                "type": "站点",
-                "status": "暂不推进"
-              },
-              {
-                "name": "TPA",
-                "type": "站点",
-                "status": "暂不推进"
-              },
-              {
-                "name": "WPB",
-                "type": "站点",
-                "status": ""
-              }
-            ]
-          },
-          {
-            "name": "Mynn",
-            "tasks": 8,
-            "site_count": 8,
-            "sites": [
-              {
-                "name": "FTM",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "JAX",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "MCO.H",
-                "type": "HUB",
-                "status": "暂不推进"
-              },
-              {
-                "name": "MIA.H",
-                "type": "HUB",
-                "status": "暂不推进"
-              },
-              {
-                "name": "OCF",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "SRQ",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "TPA",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "WPB",
-                "type": "站点",
-                "status": ""
-              }
-            ]
-          },
-          {
-            "name": "POPULARILY LLC",
-            "tasks": 8,
-            "site_count": 8,
-            "sites": [
-              {
-                "name": "FTM",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "JAX",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "MCO.H",
-                "type": "HUB",
-                "status": "暂不推进"
-              },
-              {
-                "name": "MIA.H",
-                "type": "HUB",
-                "status": "暂不推进"
-              },
-              {
-                "name": "OCF",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "SRQ",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "TPA",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "WPB",
-                "type": "站点",
-                "status": ""
-              }
-            ]
-          },
-          {
-            "name": "RAPID DISPATCH SOULUTION LLC",
-            "tasks": 8,
-            "site_count": 8,
-            "sites": [
-              {
-                "name": "FTM",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "JAX",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "MCO.H",
-                "type": "HUB",
-                "status": "暂不推进"
-              },
-              {
-                "name": "MIA.H",
-                "type": "HUB",
-                "status": "暂不推进"
-              },
-              {
-                "name": "OCF",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "SRQ",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "TPA",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "WPB",
-                "type": "站点",
-                "status": ""
-              }
-            ]
-          },
-          {
-            "name": "SELECT HR SERVICES LLC",
-            "tasks": 8,
-            "site_count": 8,
-            "sites": [
-              {
-                "name": "FTM",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "JAX",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "MCO.H",
-                "type": "HUB",
-                "status": "暂不推进"
-              },
-              {
-                "name": "MIA.H",
-                "type": "HUB",
-                "status": "暂不推进"
-              },
-              {
-                "name": "OCF",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "SRQ",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "TPA",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "WPB",
-                "type": "站点",
-                "status": ""
-              }
-            ]
-          },
-          {
-            "name": "Delin",
-            "tasks": 1,
-            "site_count": 1,
-            "sites": [
-              {
-                "name": "MIA.H",
-                "type": "HUB",
-                "status": "暂不推进"
-              }
-            ]
-          },
-          {
-            "name": "DRT 88, Inc",
-            "tasks": 1,
-            "site_count": 1,
-            "sites": [
-              {
-                "name": "MIA.H",
-                "type": "HUB",
-                "status": "暂不推进"
-              }
-            ]
-          },
-          {
-            "name": "Luxor Staffing,Inc",
-            "tasks": 1,
-            "site_count": 1,
-            "sites": [
-              {
-                "name": "MCO.H",
-                "type": "HUB",
-                "status": "暂不推进"
-              }
-            ]
-          },
-          {
-            "name": "MB DELIVERY EXPRESS INC.",
-            "tasks": 1,
-            "site_count": 1,
-            "sites": [
-              {
-                "name": "MCO.H",
-                "type": "HUB",
-                "status": "暂不推进"
               }
             ]
           }
@@ -4208,73 +3774,6 @@
         ]
       },
       {
-        "region": "荷兰",
-        "supplier_count": 5,
-        "task_count": 5,
-        "suppliers": [
-          {
-            "name": "Cosmos Logistics",
-            "tasks": 1,
-            "site_count": 1,
-            "sites": [
-              {
-                "name": "AMS-阿姆斯特仓",
-                "type": "HUB",
-                "status": "已完成"
-              }
-            ]
-          },
-          {
-            "name": "Hetwerkt MA",
-            "tasks": 1,
-            "site_count": 1,
-            "sites": [
-              {
-                "name": "AMS-阿姆斯特仓",
-                "type": "HUB",
-                "status": ""
-              }
-            ]
-          },
-          {
-            "name": "KKS-Ultrendbureau B.V.",
-            "tasks": 1,
-            "site_count": 1,
-            "sites": [
-              {
-                "name": "AMS-阿姆斯特仓",
-                "type": "HUB",
-                "status": "已完成"
-              }
-            ]
-          },
-          {
-            "name": "One Solution B.V.",
-            "tasks": 1,
-            "site_count": 1,
-            "sites": [
-              {
-                "name": "AMS-阿姆斯特仓",
-                "type": "HUB",
-                "status": ""
-              }
-            ]
-          },
-          {
-            "name": "Pacework",
-            "tasks": 1,
-            "site_count": 1,
-            "sites": [
-              {
-                "name": "AMS-阿姆斯特仓",
-                "type": "HUB",
-                "status": ""
-              }
-            ]
-          }
-        ]
-      },
-      {
         "region": "意大利",
         "supplier_count": 5,
         "task_count": 5,
@@ -4334,6 +3833,61 @@
             "sites": [
               {
                 "name": "米兰仓",
+                "type": "HUB",
+                "status": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "region": "荷兰",
+        "supplier_count": 4,
+        "task_count": 4,
+        "suppliers": [
+          {
+            "name": "Cosmos Logistics",
+            "tasks": 1,
+            "site_count": 1,
+            "sites": [
+              {
+                "name": "AMS-阿姆斯特仓",
+                "type": "HUB",
+                "status": "已完成"
+              }
+            ]
+          },
+          {
+            "name": "KKS-Ultrendbureau B.V.",
+            "tasks": 1,
+            "site_count": 1,
+            "sites": [
+              {
+                "name": "AMS-阿姆斯特仓",
+                "type": "HUB",
+                "status": "已完成"
+              }
+            ]
+          },
+          {
+            "name": "One Solution B.V.",
+            "tasks": 1,
+            "site_count": 1,
+            "sites": [
+              {
+                "name": "AMS-阿姆斯特仓",
+                "type": "HUB",
+                "status": ""
+              }
+            ]
+          },
+          {
+            "name": "Pacework",
+            "tasks": 1,
+            "site_count": 1,
+            "sites": [
+              {
+                "name": "AMS-阿姆斯特仓",
                 "type": "HUB",
                 "status": ""
               }
