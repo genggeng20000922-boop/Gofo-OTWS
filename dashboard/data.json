@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T10:38:22+08:00",
-  "generated_ts": 1797561502,
+  "updated_at": "2026-12-18T16:47:05+08:00",
+  "generated_ts": 1797583625,
   "scope": "all",
   "schedule": {
     "cron": "*/5 * * * *",
