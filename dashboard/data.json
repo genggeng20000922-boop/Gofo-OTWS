@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T14:52:42+08:00",
-  "generated_ts": 1798527162,
+  "updated_at": "2026-12-29T19:43:04+08:00",
+  "generated_ts": 1798544584,
   "scope": "all",
   "schedule": {
     "cron": "*/5 * * * *",
@@ -18,7 +18,7 @@
       {
         "id": "tbl3mOJhdyedSGZH",
         "name": "1、推广计划",
-        "rows": 438
+        "rows": 448
       }
     ]
   },
@@ -37,13 +37,13 @@
       }
     },
     "plan": {
-      "total_tasks": 438,
+      "total_tasks": 448,
       "site_count": 113,
-      "supplier_count": 85
+      "supplier_count": 88
     },
     "supplier": {
-      "total_unique": 85,
-      "cross_region_count": 13
+      "total_unique": 88,
+      "cross_region_count": 14
     }
   },
   "progress": {
@@ -1219,23 +1219,23 @@
     }
   },
   "plan": {
-    "total_tasks": 438,
+    "total_tasks": 448,
     "site_count": 113,
-    "supplier_count": 85,
+    "supplier_count": 88,
     "status_dist": {
       "已完成": 45,
-      "关闭": 11,
-      "暂不推进": 48,
-      "进行中": 1,
+      "关闭": 12,
+      "暂不推进": 35,
+      "进行中": 28,
       "延期": 15,
       "待开始": 74,
-      "未填写": 244
+      "未填写": 239
     },
     "region_dist": {
       "美西大区": 24,
-      "德州大区": 64,
+      "德州大区": 65,
       "佛州大区": 52,
-      "中南大区": 85,
+      "中南大区": 94,
       "大湖大区": 81,
       "Ground项目部": 29,
       "东北大区": 79,
@@ -1252,9 +1252,10 @@
         "未填写": 1
       },
       "德州大区": {
-        "暂不推进": 4,
+        "暂不推进": 3,
+        "关闭": 1,
         "已完成": 3,
-        "进行中": 1,
+        "进行中": 2,
         "延期": 7,
         "未填写": 49
       },
@@ -1263,9 +1264,10 @@
         "未填写": 30
       },
       "中南大区": {
-        "暂不推进": 22,
+        "进行中": 26,
+        "暂不推进": 10,
         "延期": 8,
-        "未填写": 55
+        "未填写": 50
       },
       "大湖大区": {
         "已完成": 1,
@@ -1304,28 +1306,28 @@
     "batch_dist": {
       "第一批": 25,
       "第三批": 4,
-      "第四批": 8,
-      "未填写": 382,
+      "第四批": 9,
+      "未填写": 365,
+      "第八批": 30,
       "第六批": 1,
-      "第八批": 4,
       "第五批": 6,
       "第二批": 2,
       "第七批": 6
     }
   },
   "supplier": {
-    "total_unique": 85,
-    "sum_by_region": 103,
-    "cross_region_count": 13,
-    "task_count": 355,
+    "total_unique": 88,
+    "sum_by_region": 107,
+    "cross_region_count": 14,
+    "task_count": 365,
     "excluded_suppliers": [
       "STORX"
     ],
     "by_region": [
       {
         "region": "德州大区",
-        "supplier_count": 17,
-        "task_count": 60,
+        "supplier_count": 18,
+        "task_count": 61,
         "suppliers": [
           {
             "name": "MakerS Express LLC",
@@ -1407,7 +1409,7 @@
               {
                 "name": "IAH.H",
                 "type": "HUB",
-                "status": "暂不推进"
+                "status": "关闭"
               },
               {
                 "name": "MEM.LIT",
@@ -1719,6 +1721,18 @@
                 "name": "IAH",
                 "type": "站点",
                 "status": ""
+              }
+            ]
+          },
+          {
+            "name": "Grace Hymn LLC",
+            "tasks": 1,
+            "site_count": 1,
+            "sites": [
+              {
+                "name": "IAH.H",
+                "type": "HUB",
+                "status": "进行中"
               }
             ]
           },
@@ -2147,6 +2161,497 @@
                 "name": "BWI",
                 "type": "站点",
                 "status": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "region": "中南大区",
+        "supplier_count": 12,
+        "task_count": 81,
+        "suppliers": [
+          {
+            "name": "Luxor Staffing,Inc",
+            "tasks": 14,
+            "site_count": 14,
+            "sites": [
+              {
+                "name": "ATL",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "ATL.H",
+                "type": "HUB",
+                "status": "进行中"
+              },
+              {
+                "name": "AVL",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "BNA",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "CAE",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "CLT.H",
+                "type": "HUB",
+                "status": "进行中"
+              },
+              {
+                "name": "CLT01",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "CLT02",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "GSO",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "GSP",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "MAC",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "PDK.H",
+                "type": "HUB",
+                "status": "进行中"
+              },
+              {
+                "name": "RDU",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "TRI",
+                "type": "站点",
+                "status": "延期"
+              }
+            ]
+          },
+          {
+            "name": "Direct Jobs Solutions Inc",
+            "tasks": 13,
+            "site_count": 13,
+            "sites": [
+              {
+                "name": "ATL",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "ATL.H",
+                "type": "HUB",
+                "status": "进行中"
+              },
+              {
+                "name": "AVL",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "BNA",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "CAE",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "CLT.H",
+                "type": "HUB",
+                "status": "进行中"
+              },
+              {
+                "name": "CLT01",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "CLT02",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "GSO",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "GSP",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "MAC",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "PDK.H",
+                "type": "HUB",
+                "status": "进行中"
+              },
+              {
+                "name": "RDU",
+                "type": "站点",
+                "status": ""
+              }
+            ]
+          },
+          {
+            "name": "Imperial Workforce LLC",
+            "tasks": 13,
+            "site_count": 13,
+            "sites": [
+              {
+                "name": "ATL",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "ATL.H",
+                "type": "HUB",
+                "status": "进行中"
+              },
+              {
+                "name": "AVL",
+                "type": "站点",
+                "status": "暂不推进"
+              },
+              {
+                "name": "BNA",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "CAE",
+                "type": "站点",
+                "status": "暂不推进"
+              },
+              {
+                "name": "CLT.H",
+                "type": "HUB",
+                "status": "进行中"
+              },
+              {
+                "name": "CLT01",
+                "type": "站点",
+                "status": "暂不推进"
+              },
+              {
+                "name": "CLT02",
+                "type": "站点",
+                "status": "暂不推进"
+              },
+              {
+                "name": "GSO",
+                "type": "站点",
+                "status": "暂不推进"
+              },
+              {
+                "name": "PDK",
+                "type": "站点",
+                "status": "延期"
+              },
+              {
+                "name": "PDK.H",
+                "type": "HUB",
+                "status": "进行中"
+              },
+              {
+                "name": "RDU",
+                "type": "站点",
+                "status": "暂不推进"
+              },
+              {
+                "name": "VPC",
+                "type": "站点",
+                "status": "延期"
+              }
+            ]
+          },
+          {
+            "name": "Employer Solutions Services Inc",
+            "tasks": 10,
+            "site_count": 10,
+            "sites": [
+              {
+                "name": "ATL",
+                "type": "站点",
+                "status": "暂不推进"
+              },
+              {
+                "name": "ATL.H",
+                "type": "HUB",
+                "status": "进行中"
+              },
+              {
+                "name": "BNA",
+                "type": "站点",
+                "status": "暂不推进"
+              },
+              {
+                "name": "CLT.H",
+                "type": "HUB",
+                "status": "进行中"
+              },
+              {
+                "name": "CLT01",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "CLT02",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "GSP",
+                "type": "站点",
+                "status": "延期"
+              },
+              {
+                "name": "PDK",
+                "type": "站点",
+                "status": "延期"
+              },
+              {
+                "name": "PDK.H",
+                "type": "HUB",
+                "status": "进行中"
+              },
+              {
+                "name": "RDU",
+                "type": "站点",
+                "status": "暂不推进"
+              }
+            ]
+          },
+          {
+            "name": "Executive Recruiting Center LLC",
+            "tasks": 9,
+            "site_count": 9,
+            "sites": [
+              {
+                "name": "ATL",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "ATL.H",
+                "type": "HUB",
+                "status": "进行中"
+              },
+              {
+                "name": "BNA",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "CLT.H",
+                "type": "HUB",
+                "status": "进行中"
+              },
+              {
+                "name": "CLT01",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "CLT02",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "PDK",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "PDK.H",
+                "type": "HUB",
+                "status": "进行中"
+              },
+              {
+                "name": "RDU",
+                "type": "站点",
+                "status": ""
+              }
+            ]
+          },
+          {
+            "name": "SELECT HR SERVICES LLC",
+            "tasks": 7,
+            "site_count": 7,
+            "sites": [
+              {
+                "name": "ATL",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "ATL.H",
+                "type": "HUB",
+                "status": "进行中"
+              },
+              {
+                "name": "CLT.H",
+                "type": "HUB",
+                "status": "进行中"
+              },
+              {
+                "name": "CLT01",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "CLT02",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "MAC",
+                "type": "站点",
+                "status": "延期"
+              },
+              {
+                "name": "PDK.H",
+                "type": "HUB",
+                "status": "进行中"
+              }
+            ]
+          },
+          {
+            "name": "RAPID DISPATCH SOLUTIONS LLC",
+            "tasks": 5,
+            "site_count": 5,
+            "sites": [
+              {
+                "name": "ATL",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "BNA",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "CLT01",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "CLT02",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "RDU",
+                "type": "站点",
+                "status": ""
+              }
+            ]
+          },
+          {
+            "name": "XPS STAFFING LLC",
+            "tasks": 4,
+            "site_count": 3,
+            "sites": [
+              {
+                "name": "ATL",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "ATL.H",
+                "type": "HUB",
+                "status": "进行中"
+              },
+              {
+                "name": "PDK.H",
+                "type": "HUB",
+                "status": "进行中"
+              }
+            ]
+          },
+          {
+            "name": "EMEC Staffing Services Inc",
+            "tasks": 3,
+            "site_count": 3,
+            "sites": [
+              {
+                "name": "ATL",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "ATL.H",
+                "type": "HUB",
+                "status": "进行中"
+              },
+              {
+                "name": "PDK.H",
+                "type": "HUB",
+                "status": "进行中"
+              }
+            ]
+          },
+          {
+            "name": "Center Staffing Network LLC",
+            "tasks": 1,
+            "site_count": 1,
+            "sites": [
+              {
+                "name": "PDK.H",
+                "type": "HUB",
+                "status": "进行中"
+              }
+            ]
+          },
+          {
+            "name": "JC-SL Epxress Inc",
+            "tasks": 1,
+            "site_count": 1,
+            "sites": [
+              {
+                "name": "PDK.H",
+                "type": "HUB",
+                "status": "进行中"
+              }
+            ]
+          },
+          {
+            "name": "True Prime Consulting LLC",
+            "tasks": 1,
+            "site_count": 1,
+            "sites": [
+              {
+                "name": "PDK.H",
+                "type": "HUB",
+                "status": "进行中"
               }
             ]
           }
@@ -2688,436 +3193,6 @@
             "sites": [
               {
                 "name": "MCO.H",
-                "type": "HUB",
-                "status": "暂不推进"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "region": "中南大区",
-        "supplier_count": 9,
-        "task_count": 72,
-        "suppliers": [
-          {
-            "name": "Imperial Workforce LLC",
-            "tasks": 13,
-            "site_count": 13,
-            "sites": [
-              {
-                "name": "ATL",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "ATL.H",
-                "type": "HUB",
-                "status": "暂不推进"
-              },
-              {
-                "name": "AVL",
-                "type": "站点",
-                "status": "暂不推进"
-              },
-              {
-                "name": "BNA",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "CAE",
-                "type": "站点",
-                "status": "暂不推进"
-              },
-              {
-                "name": "CLT.H",
-                "type": "HUB",
-                "status": "暂不推进"
-              },
-              {
-                "name": "CLT01",
-                "type": "站点",
-                "status": "暂不推进"
-              },
-              {
-                "name": "CLT02",
-                "type": "站点",
-                "status": "暂不推进"
-              },
-              {
-                "name": "GSO",
-                "type": "站点",
-                "status": "暂不推进"
-              },
-              {
-                "name": "PDK",
-                "type": "站点",
-                "status": "延期"
-              },
-              {
-                "name": "PDK.H",
-                "type": "HUB",
-                "status": "暂不推进"
-              },
-              {
-                "name": "RDU",
-                "type": "站点",
-                "status": "暂不推进"
-              },
-              {
-                "name": "VPC",
-                "type": "站点",
-                "status": "延期"
-              }
-            ]
-          },
-          {
-            "name": "Luxor Staffing,Inc",
-            "tasks": 13,
-            "site_count": 13,
-            "sites": [
-              {
-                "name": "ATL",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "ATL.H",
-                "type": "HUB",
-                "status": "暂不推进"
-              },
-              {
-                "name": "AVL",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "BNA",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "CAE",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "CLT01",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "CLT02",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "GSO",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "GSP",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "MAC",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "PDK.H",
-                "type": "HUB",
-                "status": "暂不推进"
-              },
-              {
-                "name": "RDU",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "TRI",
-                "type": "站点",
-                "status": "延期"
-              }
-            ]
-          },
-          {
-            "name": "Direct Jobs Solutions Inc",
-            "tasks": 12,
-            "site_count": 12,
-            "sites": [
-              {
-                "name": "ATL",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "ATL.H",
-                "type": "HUB",
-                "status": ""
-              },
-              {
-                "name": "AVL",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "BNA",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "CAE",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "CLT01",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "CLT02",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "GSO",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "GSP",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "MAC",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "PDK.H",
-                "type": "HUB",
-                "status": "暂不推进"
-              },
-              {
-                "name": "RDU",
-                "type": "站点",
-                "status": ""
-              }
-            ]
-          },
-          {
-            "name": "Employer Solutions Services Inc",
-            "tasks": 9,
-            "site_count": 9,
-            "sites": [
-              {
-                "name": "ATL",
-                "type": "站点",
-                "status": "暂不推进"
-              },
-              {
-                "name": "ATL.H",
-                "type": "HUB",
-                "status": "暂不推进"
-              },
-              {
-                "name": "BNA",
-                "type": "站点",
-                "status": "暂不推进"
-              },
-              {
-                "name": "CLT01",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "CLT02",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "GSP",
-                "type": "站点",
-                "status": "延期"
-              },
-              {
-                "name": "PDK",
-                "type": "站点",
-                "status": "延期"
-              },
-              {
-                "name": "PDK.H",
-                "type": "HUB",
-                "status": "暂不推进"
-              },
-              {
-                "name": "RDU",
-                "type": "站点",
-                "status": "暂不推进"
-              }
-            ]
-          },
-          {
-            "name": "Executive Recruiting Center LLC",
-            "tasks": 8,
-            "site_count": 8,
-            "sites": [
-              {
-                "name": "ATL",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "ATL.H",
-                "type": "HUB",
-                "status": ""
-              },
-              {
-                "name": "BNA",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "CLT.H",
-                "type": "HUB",
-                "status": ""
-              },
-              {
-                "name": "CLT01",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "CLT02",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "PDK",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "RDU",
-                "type": "站点",
-                "status": ""
-              }
-            ]
-          },
-          {
-            "name": "SELECT HR SERVICES LLC",
-            "tasks": 6,
-            "site_count": 6,
-            "sites": [
-              {
-                "name": "ATL",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "CLT.H",
-                "type": "HUB",
-                "status": ""
-              },
-              {
-                "name": "CLT01",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "CLT02",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "MAC",
-                "type": "站点",
-                "status": "延期"
-              },
-              {
-                "name": "PDK.H",
-                "type": "HUB",
-                "status": "暂不推进"
-              }
-            ]
-          },
-          {
-            "name": "RAPID DISPATCH SOLUTIONS LLC",
-            "tasks": 5,
-            "site_count": 5,
-            "sites": [
-              {
-                "name": "ATL",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "BNA",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "CLT01",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "CLT02",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "RDU",
-                "type": "站点",
-                "status": ""
-              }
-            ]
-          },
-          {
-            "name": "EMEC Staffing Services Inc",
-            "tasks": 3,
-            "site_count": 3,
-            "sites": [
-              {
-                "name": "ATL",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "ATL.H",
-                "type": "HUB",
-                "status": "暂不推进"
-              },
-              {
-                "name": "PDK.H",
-                "type": "HUB",
-                "status": "暂不推进"
-              }
-            ]
-          },
-          {
-            "name": "XPS STAFFING LLC",
-            "tasks": 3,
-            "site_count": 3,
-            "sites": [
-              {
-                "name": "ATL",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "ATL.H",
-                "type": "HUB",
-                "status": ""
-              },
-              {
-                "name": "PDK.H",
                 "type": "HUB",
                 "status": "暂不推进"
               }
