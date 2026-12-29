@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T11:41:45+08:00",
-  "generated_ts": 1798515705,
+  "updated_at": "2026-12-29T14:52:42+08:00",
+  "generated_ts": 1798527162,
   "scope": "active",
   "schedule": {
     "cron": "*/5 * * * *",
@@ -13,21 +13,21 @@
       {
         "id": "tbl6Z0fPeMdHw61W",
         "name": "2、区域推广进度",
-        "rows": 22
+        "rows": 25
       },
       {
         "id": "tbl3mOJhdyedSGZH",
         "name": "1、推广计划",
-        "rows": 388
+        "rows": 405
       }
     ]
   },
   "kpi": {
     "progress": {
-      "total_sites": 16,
-      "region_count": 7,
-      "overall_rate": 100.0,
-      "weighted_rate": 100.0,
+      "total_sites": 19,
+      "region_count": 8,
+      "overall_rate": 84.2,
+      "weighted_rate": 84.2,
       "stage_done": {
         "供应商+业务培训": 16,
         "文员提需": 16,
@@ -37,8 +37,8 @@
       }
     },
     "plan": {
-      "total_tasks": 388,
-      "site_count": 104,
+      "total_tasks": 405,
+      "site_count": 107,
       "supplier_count": 70
     },
     "supplier": {
@@ -47,10 +47,10 @@
     }
   },
   "progress": {
-    "total_sites": 16,
-    "region_count": 7,
-    "overall_rate": 100.0,
-    "weighted_rate": 100.0,
+    "total_sites": 19,
+    "region_count": 8,
+    "overall_rate": 84.2,
+    "weighted_rate": 84.2,
     "stage_done": {
       "供应商+业务培训": 16,
       "文员提需": 16,
@@ -121,6 +121,15 @@
         "todo": 0,
         "hold": 0,
         "rate": 100.0
+      },
+      {
+        "name": "中南大区",
+        "total": 3,
+        "done": 0,
+        "doing": 3,
+        "todo": 0,
+        "hold": 0,
+        "rate": 0.0
       }
     ],
     "funnel": [
@@ -149,7 +158,7 @@
       {
         "name": "供应商+业务培训",
         "完成": 16,
-        "进行中": 0,
+        "进行中": 3,
         "未开始": 0,
         "暂不推进": 0,
         "无需推广": 0
@@ -157,7 +166,7 @@
       {
         "name": "文员提需",
         "完成": 16,
-        "进行中": 0,
+        "进行中": 3,
         "未开始": 0,
         "暂不推进": 0,
         "无需推广": 0
@@ -165,7 +174,7 @@
       {
         "name": "HR发单",
         "完成": 16,
-        "进行中": 0,
+        "进行中": 3,
         "未开始": 0,
         "暂不推进": 0,
         "无需推广": 0
@@ -173,7 +182,7 @@
       {
         "name": "运营数据晾晒",
         "完成": 16,
-        "进行中": 0,
+        "进行中": 3,
         "未开始": 0,
         "暂不推进": 0,
         "无需推广": 0
@@ -181,7 +190,7 @@
       {
         "name": "推广结束",
         "完成": 16,
-        "进行中": 0,
+        "进行中": 3,
         "未开始": 0,
         "暂不推进": 0,
         "无需推广": 0
@@ -277,10 +286,10 @@
         ]
       },
       "GUS": {
-        "total_sites": 15,
-        "region_count": 6,
-        "overall_rate": 100.0,
-        "weighted_rate": 100.0,
+        "total_sites": 18,
+        "region_count": 7,
+        "overall_rate": 83.3,
+        "weighted_rate": 83.3,
         "stage_done": {
           "供应商+业务培训": 15,
           "文员提需": 15,
@@ -342,6 +351,15 @@
             "todo": 0,
             "hold": 0,
             "rate": 100.0
+          },
+          {
+            "name": "中南大区",
+            "total": 3,
+            "done": 0,
+            "doing": 3,
+            "todo": 0,
+            "hold": 0,
+            "rate": 0.0
           }
         ],
         "funnel": [
@@ -370,7 +388,7 @@
           {
             "name": "供应商+业务培训",
             "完成": 15,
-            "进行中": 0,
+            "进行中": 3,
             "未开始": 0,
             "暂不推进": 0,
             "无需推广": 0
@@ -378,7 +396,7 @@
           {
             "name": "文员提需",
             "完成": 15,
-            "进行中": 0,
+            "进行中": 3,
             "未开始": 0,
             "暂不推进": 0,
             "无需推广": 0
@@ -386,7 +404,7 @@
           {
             "name": "HR发单",
             "完成": 15,
-            "进行中": 0,
+            "进行中": 3,
             "未开始": 0,
             "暂不推进": 0,
             "无需推广": 0
@@ -394,7 +412,7 @@
           {
             "name": "运营数据晾晒",
             "完成": 15,
-            "进行中": 0,
+            "进行中": 3,
             "未开始": 0,
             "暂不推进": 0,
             "无需推广": 0
@@ -402,7 +420,7 @@
           {
             "name": "推广结束",
             "完成": 15,
-            "进行中": 0,
+            "进行中": 3,
             "未开始": 0,
             "暂不推进": 0,
             "无需推广": 0
@@ -410,10 +428,10 @@
         ]
       },
       "全部": {
-        "total_sites": 16,
-        "region_count": 7,
-        "overall_rate": 100.0,
-        "weighted_rate": 100.0,
+        "total_sites": 19,
+        "region_count": 8,
+        "overall_rate": 84.2,
+        "weighted_rate": 84.2,
         "stage_done": {
           "供应商+业务培训": 16,
           "文员提需": 16,
@@ -484,6 +502,15 @@
             "todo": 0,
             "hold": 0,
             "rate": 100.0
+          },
+          {
+            "name": "中南大区",
+            "total": 3,
+            "done": 0,
+            "doing": 3,
+            "todo": 0,
+            "hold": 0,
+            "rate": 0.0
           }
         ],
         "funnel": [
@@ -512,7 +539,7 @@
           {
             "name": "供应商+业务培训",
             "完成": 16,
-            "进行中": 0,
+            "进行中": 3,
             "未开始": 0,
             "暂不推进": 0,
             "无需推广": 0
@@ -520,7 +547,7 @@
           {
             "name": "文员提需",
             "完成": 16,
-            "进行中": 0,
+            "进行中": 3,
             "未开始": 0,
             "暂不推进": 0,
             "无需推广": 0
@@ -528,7 +555,7 @@
           {
             "name": "HR发单",
             "完成": 16,
-            "进行中": 0,
+            "进行中": 3,
             "未开始": 0,
             "暂不推进": 0,
             "无需推广": 0
@@ -536,7 +563,7 @@
           {
             "name": "运营数据晾晒",
             "完成": 16,
-            "进行中": 0,
+            "进行中": 3,
             "未开始": 0,
             "暂不推进": 0,
             "无需推广": 0
@@ -544,7 +571,7 @@
           {
             "name": "推广结束",
             "完成": 16,
-            "进行中": 0,
+            "进行中": 3,
             "未开始": 0,
             "暂不推进": 0,
             "无需推广": 0
@@ -895,6 +922,54 @@
       },
       {
         "order": 21,
+        "code": "GUS",
+        "unit": "GUS",
+        "region": "中南大区",
+        "site": "ATL.H",
+        "excluded": false,
+        "skip_stages": 0,
+        "states": {
+          "供应商+业务培训": "进行中",
+          "文员提需": "进行中",
+          "HR发单": "进行中",
+          "运营数据晾晒": "进行中",
+          "推广结束": "进行中"
+        }
+      },
+      {
+        "order": 22,
+        "code": "GUS",
+        "unit": "GUS",
+        "region": "中南大区",
+        "site": "CLT.H",
+        "excluded": false,
+        "skip_stages": 0,
+        "states": {
+          "供应商+业务培训": "进行中",
+          "文员提需": "进行中",
+          "HR发单": "进行中",
+          "运营数据晾晒": "进行中",
+          "推广结束": "进行中"
+        }
+      },
+      {
+        "order": 23,
+        "code": "GUS",
+        "unit": "GUS",
+        "region": "中南大区",
+        "site": "PDK.H",
+        "excluded": false,
+        "skip_stages": 0,
+        "states": {
+          "供应商+业务培训": "进行中",
+          "文员提需": "进行中",
+          "HR发单": "进行中",
+          "运营数据晾晒": "进行中",
+          "推广结束": "进行中"
+        }
+      },
+      {
+        "order": 24,
         "code": "GEU",
         "unit": "GEU",
         "region": "荷兰",
@@ -924,23 +999,23 @@
     }
   },
   "plan": {
-    "total_tasks": 388,
-    "site_count": 104,
+    "total_tasks": 405,
+    "site_count": 107,
     "supplier_count": 70,
     "status_dist": {
       "已完成": 45,
       "关闭": 11,
-      "暂不推进": 20,
+      "暂不推进": 32,
       "进行中": 1,
       "延期": 15,
       "待开始": 70,
-      "未填写": 226
+      "未填写": 231
     },
     "region_dist": {
       "美西大区": 24,
       "德州大区": 64,
       "佛州大区": 36,
-      "中南大区": 68,
+      "中南大区": 85,
       "大湖大区": 77,
       "Ground项目部": 29,
       "东北大区": 79,
@@ -965,9 +1040,9 @@
         "未填写": 30
       },
       "中南大区": {
-        "暂不推进": 10,
+        "暂不推进": 22,
         "延期": 8,
-        "未填写": 50
+        "未填写": 55
       },
       "大湖大区": {
         "已完成": 1,
@@ -998,7 +1073,7 @@
       "第一批": 25,
       "第三批": 4,
       "第四批": 8,
-      "未填写": 336,
+      "未填写": 353,
       "第六批": 1,
       "第五批": 6,
       "第二批": 2,
@@ -1009,7 +1084,7 @@
     "total_unique": 70,
     "sum_by_region": 87,
     "cross_region_count": 12,
-    "task_count": 306,
+    "task_count": 323,
     "excluded_suppliers": [
       "STORX"
     ],
@@ -2053,17 +2128,94 @@
       {
         "region": "中南大区",
         "supplier_count": 9,
-        "task_count": 55,
+        "task_count": 72,
         "suppliers": [
           {
-            "name": "Luxor Staffing,Inc",
-            "tasks": 11,
-            "site_count": 11,
+            "name": "Imperial Workforce LLC",
+            "tasks": 13,
+            "site_count": 13,
             "sites": [
               {
                 "name": "ATL",
                 "type": "站点",
                 "status": ""
+              },
+              {
+                "name": "ATL.H",
+                "type": "HUB",
+                "status": "暂不推进"
+              },
+              {
+                "name": "AVL",
+                "type": "站点",
+                "status": "暂不推进"
+              },
+              {
+                "name": "BNA",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "CAE",
+                "type": "站点",
+                "status": "暂不推进"
+              },
+              {
+                "name": "CLT.H",
+                "type": "HUB",
+                "status": "暂不推进"
+              },
+              {
+                "name": "CLT01",
+                "type": "站点",
+                "status": "暂不推进"
+              },
+              {
+                "name": "CLT02",
+                "type": "站点",
+                "status": "暂不推进"
+              },
+              {
+                "name": "GSO",
+                "type": "站点",
+                "status": "暂不推进"
+              },
+              {
+                "name": "PDK",
+                "type": "站点",
+                "status": "延期"
+              },
+              {
+                "name": "PDK.H",
+                "type": "HUB",
+                "status": "暂不推进"
+              },
+              {
+                "name": "RDU",
+                "type": "站点",
+                "status": "暂不推进"
+              },
+              {
+                "name": "VPC",
+                "type": "站点",
+                "status": "延期"
+              }
+            ]
+          },
+          {
+            "name": "Luxor Staffing,Inc",
+            "tasks": 13,
+            "site_count": 13,
+            "sites": [
+              {
+                "name": "ATL",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "ATL.H",
+                "type": "HUB",
+                "status": "暂不推进"
               },
               {
                 "name": "AVL",
@@ -2104,6 +2256,11 @@
                 "name": "MAC",
                 "type": "站点",
                 "status": ""
+              },
+              {
+                "name": "PDK.H",
+                "type": "HUB",
+                "status": "暂不推进"
               },
               {
                 "name": "RDU",
@@ -2119,12 +2276,17 @@
           },
           {
             "name": "Direct Jobs Solutions Inc",
-            "tasks": 10,
-            "site_count": 10,
+            "tasks": 12,
+            "site_count": 12,
             "sites": [
               {
                 "name": "ATL",
                 "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "ATL.H",
+                "type": "HUB",
                 "status": ""
               },
               {
@@ -2168,77 +2330,30 @@
                 "status": ""
               },
               {
-                "name": "RDU",
-                "type": "站点",
-                "status": ""
-              }
-            ]
-          },
-          {
-            "name": "Imperial Workforce LLC",
-            "tasks": 10,
-            "site_count": 10,
-            "sites": [
-              {
-                "name": "ATL",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "AVL",
-                "type": "站点",
+                "name": "PDK.H",
+                "type": "HUB",
                 "status": "暂不推进"
-              },
-              {
-                "name": "BNA",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "CAE",
-                "type": "站点",
-                "status": "暂不推进"
-              },
-              {
-                "name": "CLT01",
-                "type": "站点",
-                "status": "暂不推进"
-              },
-              {
-                "name": "CLT02",
-                "type": "站点",
-                "status": "暂不推进"
-              },
-              {
-                "name": "GSO",
-                "type": "站点",
-                "status": "暂不推进"
-              },
-              {
-                "name": "PDK",
-                "type": "站点",
-                "status": "延期"
               },
               {
                 "name": "RDU",
                 "type": "站点",
-                "status": "暂不推进"
-              },
-              {
-                "name": "VPC",
-                "type": "站点",
-                "status": "延期"
+                "status": ""
               }
             ]
           },
           {
             "name": "Employer Solutions Services Inc",
-            "tasks": 7,
-            "site_count": 7,
+            "tasks": 9,
+            "site_count": 9,
             "sites": [
               {
                 "name": "ATL",
                 "type": "站点",
+                "status": "暂不推进"
+              },
+              {
+                "name": "ATL.H",
+                "type": "HUB",
                 "status": "暂不推进"
               },
               {
@@ -2267,6 +2382,11 @@
                 "status": "延期"
               },
               {
+                "name": "PDK.H",
+                "type": "HUB",
+                "status": "暂不推进"
+              },
+              {
                 "name": "RDU",
                 "type": "站点",
                 "status": "暂不推进"
@@ -2275,8 +2395,8 @@
           },
           {
             "name": "Executive Recruiting Center LLC",
-            "tasks": 6,
-            "site_count": 6,
+            "tasks": 8,
+            "site_count": 8,
             "sites": [
               {
                 "name": "ATL",
@@ -2284,8 +2404,18 @@
                 "status": ""
               },
               {
+                "name": "ATL.H",
+                "type": "HUB",
+                "status": ""
+              },
+              {
                 "name": "BNA",
                 "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "CLT.H",
+                "type": "HUB",
                 "status": ""
               },
               {
@@ -2307,6 +2437,43 @@
                 "name": "RDU",
                 "type": "站点",
                 "status": ""
+              }
+            ]
+          },
+          {
+            "name": "SELECT HR SERVICES LLC",
+            "tasks": 6,
+            "site_count": 6,
+            "sites": [
+              {
+                "name": "ATL",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "CLT.H",
+                "type": "HUB",
+                "status": ""
+              },
+              {
+                "name": "CLT01",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "CLT02",
+                "type": "站点",
+                "status": ""
+              },
+              {
+                "name": "MAC",
+                "type": "站点",
+                "status": "延期"
+              },
+              {
+                "name": "PDK.H",
+                "type": "HUB",
+                "status": "暂不推进"
               }
             ]
           },
@@ -2343,53 +2510,46 @@
             ]
           },
           {
-            "name": "SELECT HR SERVICES LLC",
-            "tasks": 4,
-            "site_count": 4,
-            "sites": [
-              {
-                "name": "ATL",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "CLT01",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "CLT02",
-                "type": "站点",
-                "status": ""
-              },
-              {
-                "name": "MAC",
-                "type": "站点",
-                "status": "延期"
-              }
-            ]
-          },
-          {
             "name": "EMEC Staffing Services Inc",
-            "tasks": 1,
-            "site_count": 1,
+            "tasks": 3,
+            "site_count": 3,
             "sites": [
               {
                 "name": "ATL",
                 "type": "站点",
                 "status": ""
+              },
+              {
+                "name": "ATL.H",
+                "type": "HUB",
+                "status": "暂不推进"
+              },
+              {
+                "name": "PDK.H",
+                "type": "HUB",
+                "status": "暂不推进"
               }
             ]
           },
           {
             "name": "XPS STAFFING LLC",
-            "tasks": 1,
-            "site_count": 1,
+            "tasks": 3,
+            "site_count": 3,
             "sites": [
               {
                 "name": "ATL",
                 "type": "站点",
                 "status": ""
+              },
+              {
+                "name": "ATL.H",
+                "type": "HUB",
+                "status": ""
+              },
+              {
+                "name": "PDK.H",
+                "type": "HUB",
+                "status": "暂不推进"
               }
             ]
           }
@@ -3221,17 +3381,14 @@
   "excluded_hold": {
     "rule": "5 个推进阶段全部为「暂不推进」的站点",
     "sites": [
-      "ATL.H",
-      "CLT.H",
       "MCO.H",
       "MIA.H",
       "ORD.H",
-      "PDK.H",
       "巴黎仓",
       "米兰仓",
       "罗马仓",
       "马德里仓"
     ],
-    "count": 10
+    "count": 7
   }
 }
